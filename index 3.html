@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Routine">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>My Routine</title>
+<style>
+  :root{--bg:#f5f5fa;--card:#fff;--text:#1f2937;--muted:#6b7280;--accent:#4f46e5;--ok:#16a34a;--line:#e5e7eb}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#1a1d24;--text:#f3f4f6;--muted:#9ca3af;--accent:#818cf8;--ok:#4ade80;--line:#2a2f3a}}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:var(--bg);color:var(--text);padding-top:env(safe-area-inset-top);padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  header{padding:18px 16px 6px}
+  header h1{margin:0;font-size:22px}
+  header p{margin:2px 0 0;color:var(--muted);font-size:14px}
+  main{padding:10px 16px}
+  .card{background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:flex;align-items:center;gap:12px;border:1px solid var(--line)}
+  .card .grow{flex:1;min-width:0}
+  .card .t{font-size:16px;word-break:break-word}
+  .card .s{font-size:12px;color:var(--muted);margin-top:2px}
+  .done .t{text-decoration:line-through;color:var(--muted)}
+  .chk{width:28px;height:28px;border-radius:50%;border:2px solid var(--accent);background:none;color:#fff;font-size:16px;flex:none;cursor:pointer}
+  .chk.on{background:var(--ok);border-color:var(--ok)}
+  .del{background:none;border:none;color:var(--muted);font-size:18px;cursor:pointer;padding:4px 6px}
+  .add{display:flex;gap:8px;margin-bottom:12px}
+  .add input{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;min-width:0}
+  .add input[type=time]{flex:none;width:110px}
+  .add button{padding:0 16px;border:none;border-radius:12px;background:var(--accent);color:#fff;font-size:20px;cursor:pointer}
+  nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  nav button{flex:1;padding:10px 0 8px;background:none;border:none;color:var(--muted);font-size:12px;cursor:pointer}
+  nav button span{display:block;font-size:22px}
+  nav button.active{color:var(--accent);font-weight:600}
+  .days{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
+  .days button{flex:1;min-width:44px;padding:8px 0;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+  .days button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .dots{display:flex;gap:4px;margin-top:6px}
+  .dot{width:14px;height:14px;border-radius:4px;background:var(--line)}
+  .dot.on{background:var(--ok)}
+  .streak{font-weight:700;color:var(--accent);font-size:15px;flex:none}
+  .now{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .empty{text-align:center;color:var(--muted);padding:30px 0}
+  .bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:8px}
+  .bar div{height:100%;background:var(--ok);transition:width .3s}
+</style>
+</head>
+<body>
+<header><h1 id="title"></h1><p id="sub"></p></header>
+<main id="view"></main>
+<nav>
+  <button data-tab="today"><span>✅</span>Today</button>
+  <button data-tab="habits"><span>🔥</span>Habits</button>
+  <button data-tab="tt"><span>🗓️</span>Timetable</button>
+</nav>
+
+<script>
+const KEY = 'routine-v1';
+const uid = () => Math.random().toString(36).slice(2, 9);
+const dstr = d => { const x = new Date(d); return x.getFullYear() + '-' + String(x.getMonth()+1).padStart(2,'0') + '-' + String(x.getDate()).padStart(2,'0'); };
+const today = () => dstr(new Date());
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+let state;
+try { state = JSON.parse(localStorage.getItem(KEY)); } catch(e) {}
+state = state || { tasks: [], habits: [], tt: {0:[],1:[],2:[],3:[],4:[],5:[],6:[]} };
+let tab = 'today';
+let ttDay = new Date().getDay();
+
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {} };
+
+function streak(h) {
+  let n = 0, d = new Date();
+  if (!h.log[dstr(d)]) d.setDate(d.getDate() - 1); // today not done yet: don't break streak
+  while (h.log[dstr(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
+function render() {
+  const now = new Date();
+  document.getElementById('title').textContent = tab === 'today' ? 'Today' : tab === 'habits' ? 'Habits' : 'Timetable';
+  document.getElementById('sub').textContent = now.toLocaleDateString('en-IN', { weekday:'long', day:'numeric', month:'long' });
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  const v = document.getElementById('view');
+
+  if (tab === 'today') {
+    const list = state.tasks.filter(t => t.date === today());
+    const done = list.filter(t => t.done).length;
+    const pct = list.length ? Math.round(done / list.length * 100) : 0;
+    v.innerHTML = `
+      <div class="add"><input id="in" placeholder="New task..." maxlength="120"><button onclick="addTask()">＋</button></div>
+      ${list.length ? `<div class="card" style="display:block"><b>${done}/${list.length} done</b><div class="bar"><div style="width:${pct}%"></div></div></div>` : ''}
+      ${list.length ? list.map(t => `
+        <div class="card ${t.done ? 'done' : ''}">
+          <button class="chk ${t.done ? 'on' : ''}" onclick="toggleTask('${t.id}')">${t.done ? '✓' : ''}</button>
+          <div class="grow t">${esc(t.text)}</div>
+          <button class="del" onclick="delTask('${t.id}')">✕</button>
+        </div>`).join('') : '<div class="empty">No tasks for today. Add one above 👆</div>'}`;
+    bindEnter(addTask);
+  }
+
+  if (tab === 'habits') {
+    v.innerHTML = `
+      <div class="add"><input id="in" placeholder="New habit (e.g. Water, Walk)" maxlength="60"><button onclick="addHabit()">＋</button></div>
+      ${state.habits.length ? state.habits.map(h => {
+        const dots = [6,5,4,3,2,1,0].map(i => { const d = new Date(); d.setDate(d.getDate() - i); return `<div class="dot ${h.log[dstr(d)] ? 'on' : ''}"></div>`; }).join('');
+        return `<div class="card">
+          <button class="chk ${h.log[today()] ? 'on' : ''}" onclick="toggleHabit('${h.id}')">${h.log[today()] ? '✓' : ''}</button>
+          <div class="grow"><div class="t">${esc(h.name)}</div><div class="dots">${dots}</div></div>
+          <div class="streak">🔥 ${streak(h)}</div>
+          <button class="del" onclick="delHabit('${h.id}')">✕</button>
+        </div>`; }).join('') : '<div class="empty">No habits yet. Start one today 💪</div>'}`;
+    bindEnter(addHabit);
+  }
+
+  if (tab === 'tt') {
+    const items = [...state.tt[ttDay]].sort((a, b) => a.time.localeCompare(b.time));
+    const hm = String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+    let nowId = null;
+    if (ttDay === now.getDay()) items.forEach(i => { if (i.time <= hm) nowId = i.id; });
+    v.innerHTML = `
+      <div class="days">${DAYS.map((d, i) => `<button class="${i === ttDay ? 'active' : ''}" onclick="ttDay=${i};render()">${d}</button>`).join('')}</div>
+      <div class="add"><input type="time" id="tm" value="09:00"><input id="in" placeholder="What to do?" maxlength="80"><button onclick="addBlock()">＋</button></div>
+      ${items.length ? items.map(i => `
+        <div class="card ${i.id === nowId ? 'now' : ''}">
+          <div class="streak" style="min-width:56px">${i.time}</div>
+          <div class="grow t">${esc(i.text)}</div>
+          <button class="del" onclick="delBlock('${i.id}')">✕</button>
+        </div>`).join('') : '<div class="empty">Nothing scheduled for this day 🗓️</div>'}
+      ${items.length ? '<div class="s" style="text-align:center;color:var(--muted);font-size:12px"><a href="#" onclick="copyDay();return false" style="color:var(--accent)">Copy this day to all days</a></div>' : ''}`;
+    bindEnter(addBlock);
+  }
+}
+
+function bindEnter(fn) {
+  const el = document.getElementById('in');
+  if (el) el.addEventListener('keydown', e => { if (e.key === 'Enter') fn(); });
+}
+const val = () => { const el = document.getElementById('in'); return el ? el.value.trim() : ''; };
+
+function addTask() { const t = val(); if (!t) return; state.tasks.push({ id: uid(), text: t, done: false, date: today() }); save(); render(); }
+function toggleTask(id) { const t = state.tasks.find(x => x.id === id); t.done = !t.done; save(); render(); }
+function delTask(id) { state.tasks = state.tasks.filter(x => x.id !== id); save(); render(); }
+
+function addHabit() { const n = val(); if (!n) return; state.habits.push({ id: uid(), name: n, log: {} }); save(); render(); }
+function toggleHabit(id) { const h = state.habits.find(x => x.id === id); if (h.log[today()]) delete h.log[today()]; else h.log[today()] = true; save(); render(); }
+function delHabit(id) { if (confirm('Delete this habit?')) { state.habits = state.habits.filter(x => x.id !== id); save(); render(); } }
+
+function addBlock() { const t = val(); const tm = document.getElementById('tm').value; if (!t || !tm) return; state.tt[ttDay].push({ id: uid(), time: tm, text: t }); save(); render(); }
+function delBlock(id) { state.tt[ttDay] = state.tt[ttDay].filter(x => x.id !== id); save(); render(); }
+function copyDay() {
+  if (!confirm('Copy this timetable to all other days? (It will replace them.)')) return;
+  for (let d = 0; d < 7; d++) if (d !== ttDay) state.tt[d] = state.tt[ttDay].map(i => ({ ...i, id: uid() }));
+  save(); render();
+}
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => { tab = b.dataset.tab; render(); });
+render();
+setInterval(() => { if (tab === 'tt' && !document.activeElement.matches('input')) render(); }, 60000);
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
